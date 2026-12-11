@@ -1,0 +1,13 @@
+<div class="faq">
+  {% for item in faqs %}
+  <details class="faq__item">
+    <summary class="faq__question">
+      <span>{{ item.question }}</span>
+      <span class="faq__icon" aria-hidden="true"></span>
+    </summary>
+    <div class="faq__answer">
+      <p>{{ item.answer }}</p>
+    </div>
+  </details>
+  {% endfor %}
+</div>

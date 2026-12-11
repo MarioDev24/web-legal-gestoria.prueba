@@ -1,0 +1,67 @@
+{% from "partials/icon.html" import icon %}
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="brand brand--footer" href="{{ url_for('home') }}" aria-label="{{ site.brand }}, inicio">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="40" height="40" fill="none">
+              <rect x="1" y="1" width="38" height="38" rx="2" stroke="currentColor" stroke-width="1.25"/>
+              <path d="M11 30V19a9 9 0 0 1 18 0v11" stroke="#c2a15b" stroke-width="1.5"/>
+              <path d="M16 30V20M24 30V20" stroke="currentColor" stroke-width="1"/>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">{{ site.brand }}</span>
+            <span class="brand__tag">{{ site.tagline }}</span>
+          </span>
+        </a>
+        <p class="site-footer__text">
+          Asesoría jurídica, fiscal y de gestoría para particulares y empresas.
+          Criterio técnico, lenguaje claro y un interlocutor real.
+        </p>
+      </div>
+
+      <nav class="site-footer__col" aria-labelledby="footer-servicios">
+        <h2 class="site-footer__title" id="footer-servicios">Servicios</h2>
+        <ul class="site-footer__list">
+          {% for service in services %}
+          <li><a href="{{ url_for('service_detail', slug=service.slug) }}">{{ service.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-labelledby="footer-despacho">
+        <h2 class="site-footer__title" id="footer-despacho">Despacho</h2>
+        <ul class="site-footer__list">
+          <li><a href="{{ url_for('about') }}">Sobre nosotros</a></li>
+          <li><a href="{{ url_for('team_page') }}">Equipo</a></li>
+          <li><a href="{{ url_for('contact') }}">Contacto</a></li>
+          <li><a href="{{ url_for('legal_notice') }}">Aviso legal</a></li>
+          <li><a href="{{ url_for('privacy') }}">Privacidad</a></li>
+          <li><a href="{{ url_for('cookies') }}">Cookies</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__col">
+        <h2 class="site-footer__title">Contacto</h2>
+        <address class="site-footer__address">
+          <span>{{ site.address.street }}</span>
+          <span>{{ site.address.postal_code }} {{ site.address.city }}</span>
+          <a href="tel:{{ site.phone_href }}">{{ site.phone }}</a>
+          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        </address>
+        <ul class="site-footer__hours">
+          {% for block in site.hours %}
+          <li><span>{{ block.label }}</span><span>{{ block.time }}</span></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>© {{ current_year }} {{ site.brand }}. Todos los derechos reservados.</p>
+      <p class="site-footer__note">{{ legal_note }}</p>
+    </div>
+  </div>
+</footer>

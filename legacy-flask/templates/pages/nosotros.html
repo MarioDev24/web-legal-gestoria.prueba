@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% from "partials/icon.html" import icon %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Migas de pan">
+      <ol>
+        <li><a href="{{ url_for('home') }}">Inicio</a></li>
+        <li><span aria-current="page">Sobre nosotros</span></li>
+      </ol>
+    </nav>
+    <p class="eyebrow">El despacho</p>
+    <h1 class="page-hero__title">Criterio técnico, lenguaje claro y acompañamiento real.</h1>
+    <p class="page-hero__lead">
+      Lex & Gestión nace de una idea sencilla: el asesoramiento jurídico debe ayudar a decidir,
+      no añadir incertidumbre. Trabajamos desde Madrid para particulares y empresas.
+    </p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="quienes-title">
+  <div class="container split split--center">
+    <div class="split__content">
+      <p class="eyebrow">Quiénes somos</p>
+      <h2 id="quienes-title">Un despacho que explica antes de actuar.</h2>
+      <p>
+        Reunimos abogados y gestores en un mismo equipo para resolver asuntos que, con frecuencia,
+        llegan entrelazados: una herencia con implicaciones fiscales, una empresa que necesita
+        revisar contratos y cumplir obligaciones, una familia que afronta una separación.
+      </p>
+      <p>
+        Nuestra forma de trabajar parte de la escucha. Ordenamos la información, identificamos los
+        plazos y presentamos las opciones con sus consecuencias. Después, ejecutamos con rigor y
+        mantenemos un seguimiento cercano.
+      </p>
+      <div class="split__actions">
+        <a class="btn btn--primary" href="{{ url_for('contact') }}">Hable con nosotros</a>
+        <a class="btn btn--ghost" href="{{ url_for('team_page') }}">Conocer el equipo</a>
+      </div>
+    </div>
+
+    <div class="commitment-panel commitment-panel--sand">
+      <span class="commitment-panel__label">Lo que nos guía</span>
+      <p class="commitment-panel__quote">Ni tecnicismos innecesarios, ni decisiones precipitadas.</p>
+      <div class="commitment-panel__foot">
+        <span>{{ site.brand }}</span>
+        <span>{{ site.address.city }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--muted" aria-labelledby="valores-title">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__main">
+        <p class="eyebrow">Nuestros valores</p>
+        <h2 id="valores-title">Cuatro principios que sostienen cada asunto.</h2>
+      </div>
+      <p class="section-head__lead">
+        No son un eslogan: son criterios que aplicamos al organizar el trabajo, comunicarnos con
+        el cliente y tomar decisiones.
+      </p>
+    </div>
+
+    <div class="value-grid">
+      <article class="value-card">
+        <span class="value-card__icon">{{ icon("message", "icon icon--lg") }}</span>
+        <h3 class="value-card__title">Claridad</h3>
+        <p class="value-card__text">Explicamos qué ocurre, qué opciones existen y qué implica cada una, en un lenguaje comprensible.</p>
+      </article>
+      <article class="value-card">
+        <span class="value-card__icon">{{ icon("scale", "icon icon--lg") }}</span>
+        <h3 class="value-card__title">Rigor</h3>
+        <p class="value-card__text">Revisamos la documentación, los plazos y la jurisprudencia aplicable antes de proponer una actuación.</p>
+      </article>
+      <article class="value-card">
+        <span class="value-card__icon">{{ icon("users", "icon icon--lg") }}</span>
+        <h3 class="value-card__title">Cercanía</h3>
+        <p class="value-card__text">Cada cliente tiene un interlocutor identificable. Respondemos y mantenemos informado durante el proceso.</p>
+      </article>
+      <article class="value-card">
+        <span class="value-card__icon">{{ icon("lock", "icon icon--lg") }}</span>
+        <h3 class="value-card__title">Confidencialidad</h3>
+        <p class="value-card__text">Tratamos la información del cliente con reserva y aplicamos medidas proporcionadas para protegerla.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--flush" aria-label="Solicitar consulta">
+  <div class="container">
+    {% set cta_title = "Conozcámonos" %}
+    {% set cta_text = "Si quiere valorar si somos el despacho adecuado para su asunto, escríbanos o llámenos. Le responderemos con claridad." %}
+    {% include "partials/cta.html" %}
+  </div>
+</section>
+{% endblock %}

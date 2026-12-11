@@ -1,0 +1,53 @@
+{% from "partials/icon.html" import icon %}
+<div class="topbar">
+  <div class="container topbar__inner">
+    <p class="topbar__note">Madrid · Atención presencial y online</p>
+    <div class="topbar__links">
+      <a class="topbar__link" href="tel:{{ site.phone_href }}">{{ icon("phone") }}<span>{{ site.phone }}</span></a>
+      <a class="topbar__link" href="mailto:{{ site.email }}">{{ icon("mail") }}<span>{{ site.email }}</span></a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="brand" href="{{ url_for('home') }}" aria-label="{{ site.brand }}, inicio">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="40" height="40" fill="none">
+          <rect x="1" y="1" width="38" height="38" rx="2" stroke="currentColor" stroke-width="1.25"/>
+          <path d="M11 30V19a9 9 0 0 1 18 0v11" stroke="#c2a15b" stroke-width="1.5"/>
+          <path d="M16 30V20M24 30V20" stroke="currentColor" stroke-width="1"/>
+        </svg>
+      </span>
+      <span class="brand__text">
+        <span class="brand__name">{{ site.brand }}</span>
+        <span class="brand__tag">{{ site.tagline }}</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="nav-toggle__label">Menú</span>
+      <span class="nav-toggle__icon" aria-hidden="true"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal" data-nav>
+      <ul class="site-nav__list">
+        <li>
+          <a href="{{ url_for('services_index') }}"{% if page == 'servicios' %} aria-current="page"{% endif %}>Servicios</a>
+        </li>
+        <li>
+          <a href="{{ url_for('about') }}"{% if page == 'nosotros' %} aria-current="page"{% endif %}>Sobre nosotros</a>
+        </li>
+        <li>
+          <a href="{{ url_for('team_page') }}"{% if page == 'equipo' %} aria-current="page"{% endif %}>Equipo</a>
+        </li>
+        <li>
+          <a href="{{ url_for('contact') }}"{% if page == 'contacto' %} aria-current="page"{% endif %}>Contacto</a>
+        </li>
+      </ul>
+      <a class="btn btn--primary site-nav__cta" href="{{ url_for('contact') }}">Solicitar consulta</a>
+    </nav>
+  </div>
+</header>
+
+<div class="nav-backdrop" data-nav-backdrop hidden></div>

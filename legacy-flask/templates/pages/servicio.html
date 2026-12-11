@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% from "partials/icon.html" import icon %}
+
+{% block content %}
+<section class="page-hero page-hero--navy">
+  <div class="container">
+    <nav class="breadcrumbs breadcrumbs--light" aria-label="Migas de pan">
+      <ol>
+        {% for crumb in breadcrumbs %}
+        <li>
+          {% if not loop.last %}
+          <a href="{{ crumb.url }}">{{ crumb.label }}</a>
+          {% else %}
+          <span aria-current="page">{{ crumb.label }}</span>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ol>
+    </nav>
+    <p class="eyebrow eyebrow--light">Área de práctica</p>
+    <h1 class="page-hero__title">{{ service.title }}</h1>
+    <p class="page-hero__lead">{{ service.lead }}</p>
+    <div class="page-hero__actions">
+      <a class="btn btn--gold" href="{{ url_for('contact') }}">Consultar este servicio</a>
+      <a class="btn btn--ghost-light" href="{{ url_for('services_index') }}">Ver todas las áreas</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container service-layout">
+    <div class="prose">
+      <h2>Qué hacemos</h2>
+      <p>{{ service.intro }}</p>
+
+      <h3>Servicios incluidos</h3>
+      <ul class="checklist checklist--boxed">
+        {% for item in service.bullets %}
+        <li>{{ icon("check", "icon icon--sm") }}<span>{{ item }}</span></li>
+        {% endfor %}
+      </ul>
+
+      <h3>A quién ayudamos</h3>
+      <p>{{ service.audience }}</p>
+
+      <h3>Cómo lo abordamos</h3>
+      <p>
+        La primera conversación sirve para delimitar el asunto y comprobar si existe un plazo
+        urgente. Después revisamos la documentación, le presentamos las opciones y acordamos el
+        alcance del trabajo por escrito. Si el asunto requiere la intervención de otra área,
+        coordinamos internamente para que usted no tenga que repetir su historia.
+      </p>
+    </div>
+
+    <aside class="service-aside">
+      <div class="contact-card">
+        <p class="contact-card__eyebrow">¿Necesita asesoría?</p>
+        <h2 class="contact-card__title">Hable con un especialista</h2>
+        <p class="contact-card__text">Cuéntenos su caso y le indicaremos cómo podemos ayudarle.</p>
+        <a class="btn btn--primary btn--full" href="{{ url_for('contact') }}">Solicitar una consulta</a>
+        <a class="contact-card__link" href="tel:{{ site.phone_href }}">{{ icon("phone", "icon icon--sm") }} {{ site.phone }}</a>
+        <a class="contact-card__link" href="mailto:{{ site.email }}">{{ icon("mail", "icon icon--sm") }} {{ site.email }}</a>
+      </div>
+
+      <nav class="aside-nav" aria-labelledby="otras-areas">
+        <h2 class="aside-nav__title" id="otras-areas">Otras áreas</h2>
+        <ul class="aside-nav__list">
+          {% for other in services if other.slug != service.slug %}
+          <li><a href="{{ url_for('service_detail', slug=other.slug) }}">{{ other.title }} {{ icon("arrow-right", "icon icon--sm") }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </aside>
+  </div>
+</section>
+
+{% if faqs %}
+<section class="section section--muted" aria-labelledby="faq-title">
+  <div class="container container--narrow">
+    <div class="section-head section-head--stack">
+      <div class="section-head__main">
+        <p class="eyebrow">Dudas habituales</p>
+        <h2 id="faq-title">Preguntas frecuentes</h2>
+      </div>
+    </div>
+    {% include "partials/faq.html" %}
+  </div>
+</section>
+{% endif %}
+
+<section class="section section--flush" aria-label="Solicitar consulta">
+  <div class="container">
+    {% set cta_title = "Resolvamos su consulta" %}
+    {% set cta_text = "Le indicaremos si podemos ayudarle, qué información necesitamos y cuáles serían los siguientes pasos." %}
+    {% include "partials/cta.html" %}
+  </div>
+</section>
+{% endblock %}

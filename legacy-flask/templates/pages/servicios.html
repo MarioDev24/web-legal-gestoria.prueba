@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% from "partials/icon.html" import icon %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Migas de pan">
+      <ol>
+        <li><a href="{{ url_for('home') }}">Inicio</a></li>
+        <li><span aria-current="page">Servicios</span></li>
+      </ol>
+    </nav>
+    <p class="eyebrow">Áreas de práctica</p>
+    <h1 class="page-hero__title">Servicios jurídicos y de gestoría</h1>
+    <p class="page-hero__lead">
+      Cubrimos las necesidades legales, fiscales y administrativas de particulares y empresas.
+      Puede empezar por el área que le interesa o contarnos su caso y le orientamos.
+    </p>
+    <div class="page-hero__actions">
+      <a class="btn btn--primary" href="{{ url_for('contact') }}">Solicitar una consulta</a>
+      <a class="btn btn--ghost" href="#todas-las-areas">Explorar servicios</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="todas-las-areas" aria-labelledby="servicios-title">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__main">
+        <p class="eyebrow">Seis áreas conectadas</p>
+        <h2 id="servicios-title">Elija el área que necesita</h2>
+      </div>
+      <p class="section-head__lead">
+        Si no está seguro de qué servicio encaja, no se preocupe: en la primera conversación
+        identificamos la materia y el equipo adecuado.
+      </p>
+    </div>
+
+    <div class="service-grid">
+      {% for service in services %}
+        {% set card_index = loop.index %}
+        {% include "partials/service-card.html" %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--muted" aria-labelledby="comoLlegar-title">
+  <div class="container split split--center">
+    <div class="split__content">
+      <p class="eyebrow">No sabe por dónde empezar</p>
+      <h2 id="comoLlegar-title">Cuéntenos su caso. Le orientamos.</h2>
+      <p class="split__lead">
+        No necesitamos que conozca la terminología jurídica ni que tenga claro el procedimiento.
+        Basta con explicarnos qué ha ocurrido y qué le gustaría resolver.
+      </p>
+      <div class="split__actions">
+        <a class="btn btn--primary" href="{{ url_for('contact') }}">Contactar con el despacho</a>
+        <a class="btn btn--ghost" href="tel:{{ site.phone_href }}">{{ icon("phone", "icon icon--sm") }} {{ site.phone }}</a>
+      </div>
+    </div>
+    <aside class="info-panel">
+      <h3 class="info-panel__title">Qué le pediremos</h3>
+      <ul class="checklist">
+        <li>{{ icon("check", "icon icon--sm") }}<span>Un resumen de los hechos y las fechas relevantes</span></li>
+        <li>{{ icon("check", "icon icon--sm") }}<span>La documentación básica que tenga disponible</span></li>
+        <li>{{ icon("check", "icon icon--sm") }}<span>Si existe un plazo o una comunicación oficial</span></li>
+      </ul>
+      <p class="info-panel__note">No envíe documentación sensible por correo electrónico sin indicación previa del despacho.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--flush" aria-label="Solicitar consulta">
+  <div class="container">
+    {% set cta_title = "Hablemos de su asunto" %}
+    {% set cta_text = "Le explicaremos el alcance del servicio y los siguientes pasos antes de que tome ninguna decisión." %}
+    {% include "partials/cta.html" %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,21 @@
+{
+  "intro": "Un equipo multidisciplinar que coordina la parte jurídica, fiscal y administrativa de cada asunto. Cada cliente tiene un interlocutor claro y accesible.",
+  "note": "Los perfiles profesionales se publicarán cuando el despacho facilite los datos definitivos. Mientras tanto, estas son las áreas que cubre el equipo.",
+  "areas": [
+    {
+      "title": "Derecho civil y familia",
+      "description": "Herencias, contratos, arrendamientos, separaciones, custodia y pensiones. Un enfoque que busca acuerdos sostenibles y protege el patrimonio familiar.",
+      "tags": ["Herencias", "Contratos", "Divorcios", "Custodia"]
+    },
+    {
+      "title": "Derecho laboral y mercantil",
+      "description": "Despidos, reclamaciones, negociación colectiva, sociedades, pactos de socios y contratos mercantiles. Prevención y defensa con criterio práctico.",
+      "tags": ["Despidos", "Reclamaciones", "Sociedades", "Pactos de socios"]
+    },
+    {
+      "title": "Fiscalidad y gestoría",
+      "description": "IRPF, IVA, requerimientos, extranjería, tráfico y subvenciones. Coordinación entre el cumplimiento fiscal y la realidad administrativa del cliente.",
+      "tags": ["IRPF", "IVA", "Extranjería", "Subvenciones"]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{% from "partials/icon.html" import icon %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title }}</title>
+<meta name="description" content="{{ meta_description }}">
+<link rel="canonical" href="{{ site_url }}{{ canonical }}">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.brand }}">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="{{ page_title }}">
+<meta property="og:description" content="{{ meta_description }}">
+<meta property="og:url" content="{{ site_url }}{{ canonical }}">
+<meta property="og:image" content="{{ site_url }}{{ url_for('static', filename='img/og-image.png') }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lex & Gestión, asesoría jurídica y gestoría en Madrid">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page_title }}">
+<meta name="twitter:description" content="{{ meta_description }}">
+<meta name="twitter:image" content="{{ site_url }}{{ url_for('static', filename='img/og-image.png') }}">
+
+<link rel="icon" href="{{ url_for('static', filename='icons/favicon.svg') }}" type="image/svg+xml">
+<link rel="alternate icon" href="{{ url_for('favicon') }}" type="image/x-icon">
+<link rel="preload" href="{{ url_for('static', filename='fonts/fraunces-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+
+<script type="application/ld+json">{{ legal_service | tojson }}</script>
+{% if faq_schema %}
+<script type="application/ld+json">{{ faq_schema | tojson }}</script>
+{% endif %}
+{% if breadcrumb_schema %}
+<script type="application/ld+json">{{ breadcrumb_schema | tojson }}</script>
+{% endif %}

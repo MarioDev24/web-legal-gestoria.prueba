@@ -1,0 +1,176 @@
+[
+  {
+    "slug": "derecho-civil",
+    "title": "Derecho civil",
+    "summary": "Herencias, contratos, arrendamientos y reclamaciones civiles, con una hoja de ruta clara desde el primer día.",
+    "lead": "Acompañamiento jurídico en las relaciones civiles que más afectan al patrimonio y a la vida cotidiana.",
+    "intro": "Revisamos cada situación con calma, ordenamos la documentación y le explicamos las opciones reales antes de iniciar cualquier actuación. Si el asunto puede resolverse mediante acuerdo, buscamos esa vía; si requiere reclamación judicial, preparamos el caso con rigor.",
+    "audience": "Particulares, familias, propietarios y pequeñas empresas que necesitan ordenar una herencia, firmar un contrato con garantías o resolver un conflicto civil.",
+    "bullets": [
+      "Tramitación de herencias, testamentos y declaraciones de herederos",
+      "Contratos de compraventa, arrendamiento y préstamo",
+      "Reclamaciones de cantidad y responsabilidad civil",
+      "División de bienes y conflictos en comunidades de propietarios"
+    ],
+    "icon": "civil",
+    "faq": [
+      {
+        "question": "¿Puedo tramitar una herencia si hay testamento?",
+        "answer": "Sí. El testamento simplifica el proceso, pero sigue siendo necesario formalizar la aceptación, liquidar impuestos y distribuir los bienes. Le indicamos los pasos y los plazos aplicables a su caso."
+      },
+      {
+        "question": "¿Merece la pena reclamar una deuda pequeña?",
+        "answer": "Depende del importe, de las pruebas disponibles y de la solvencia de la otra parte. En la primera consulta valoramos si la reclamación es proporcionada y qué vía resulta más eficaz."
+      }
+    ],
+    "seo": {
+      "title": "Derecho civil en Madrid — Lex & Gestión",
+      "description": "Asesoría en herencias, contratos, arrendamientos y reclamaciones civiles en Madrid. Le explicamos las opciones y los pasos antes de actuar."
+    }
+  },
+  {
+    "slug": "derecho-de-familia",
+    "title": "Derecho de familia",
+    "summary": "Separaciones, divorcios, custodia y pensiones, con especial cuidado en los acuerdos que afectan a la familia.",
+    "lead": "Soluciones jurídicas para momentos delicados, con un enfoque que prioriza el acuerdo y protege a los más vulnerables.",
+    "intro": "Los asuntos de familia requieren algo más que conocimiento técnico: requieren escucha y tacto. Analizamos la situación familiar, los ingresos, la vivienda y las necesidades de los hijos para proponer una solución sostenible y revisable.",
+    "audience": "Parejas que se separan, familias con hijos menores, personas que necesitan modificar medidas anteriores o regularizar situaciones de custodia y alimentos.",
+    "bullets": [
+      "Divorcios y separaciones de mutuo acuerdo o contenciosos",
+      "Custodia, régimen de visitas y pensión de alimentos",
+      "Modificación de medidas y ejecución de sentencias",
+      "Liquidación de gananciales y convenios reguladores"
+    ],
+    "icon": "familia",
+    "faq": [
+      {
+        "question": "¿Es obligatorio ir a juicio para divorciarse?",
+        "answer": "No siempre. Si ambas partes están de acuerdo, el divorcio puede tramitarse de forma consensuada ante notario o en un procedimiento de mutuo acuerdo más ágil. Valoramos la vía más adecuada."
+      },
+      {
+        "question": "¿Se puede revisar la pensión de alimentos?",
+        "answer": "Sí, cuando cambian de forma sustancial las circunstancias económicas o las necesidades del menor. Es necesario acreditarlo y tramitar la modificación correspondiente."
+      }
+    ],
+    "seo": {
+      "title": "Derecho de familia en Madrid — Lex & Gestión",
+      "description": "Divorcios, separaciones, custodia, pensiones y modificación de medidas en Madrid. Un enfoque cercano y orientado al acuerdo."
+    }
+  },
+  {
+    "slug": "derecho-laboral",
+    "title": "Derecho laboral",
+    "summary": "Despidos, reclamaciones de cantidad, negociación y revisión de contratos, desde una perspectiva práctica.",
+    "lead": "Defendemos sus derechos como trabajador o le ayudamos a ordenar las relaciones laborales de su empresa.",
+    "intro": "Un despido, un impago o una modificación de condiciones pueden tener plazos muy cortos. Revisamos la documentación, calculamos las cantidades que podrían corresponderle y le explicamos las consecuencias de cada opción antes de presentar una reclamación.",
+    "audience": "Trabajadores que han visto modificadas o extinguidas sus condiciones, y empresas que necesitan revisar contratos, convenios o procedimientos internos.",
+    "bullets": [
+      "Impugnación de despidos y reclamaciones de cantidad",
+      "Revisión de contratos, nóminas y convenios colectivos",
+      "Negociación de salidas y acuerdos de extinción",
+      "Prevención de riesgos y protocolos internos"
+    ],
+    "icon": "laboral",
+    "faq": [
+      {
+        "question": "¿Cuánto tiempo tengo para reclamar un despido?",
+        "answer": "El plazo general es de veinte días hábiles desde la fecha de efectos del despido. Es un plazo corto, por lo que conviene revisar el caso cuanto antes."
+      },
+      {
+        "question": "¿Puedo reclamar si sigo trabajando en la empresa?",
+        "answer": "Sí. Se pueden reclamar diferencias salariales, horas extras o modificaciones de condiciones sin que ello implique dejar el puesto. Analizamos la vía y los riesgos."
+      }
+    ],
+    "seo": {
+      "title": "Derecho laboral en Madrid — Lex & Gestión",
+      "description": "Despidos, reclamaciones de cantidad y revisión de contratos laborales en Madrid. Plazos claros y acompañamiento desde el primer día."
+    }
+  },
+  {
+    "slug": "derecho-fiscal",
+    "title": "Derecho fiscal y contable",
+    "summary": "IRPF, IVA, impuestos locales y respuesta a requerimientos, con coordinación contable y jurídica.",
+    "lead": "Cumplimiento fiscal ordenado y defensa frente a comprobaciones, requerimientos y liquidaciones.",
+    "intro": "La fiscalidad no debería ser una fuente de incertidumbre. Revisamos su situación, ordenamos la documentación y le ayudamos a cumplir con sus obligaciones. Si ya ha recibido un requerimiento, preparamos la respuesta con el soporte técnico necesario.",
+    "audience": "Particulares con rentas complejas, autónomos y pymes que necesitan coordinación entre contabilidad, impuestos y decisiones jurídicas.",
+    "bullets": [
+      "Declaraciones de IRPF, IVA e impuestos locales",
+      "Respuesta a requerimientos y comprobaciones tributarias",
+      "Planificación fiscal y revisión de operaciones",
+      "Coordinación con asesoría contable y laboral"
+    ],
+    "icon": "fiscal",
+    "faq": [
+      {
+        "question": "¿Qué hago si recibo un requerimiento de Hacienda?",
+        "answer": "No lo deje pasar. Revise el plazo indicado y reúna la documentación solicitada. Le ayudamos a preparar una respuesta ordenada y a valorar si conviene presentar alegaciones."
+      },
+      {
+        "question": "¿Pueden revisar mi declaración de años anteriores?",
+        "answer": "Sí. La Administración puede comprobar ejercicios no prescritos. Si detectamos un error, conviene corregirlo antes de que la comprobación avance."
+      }
+    ],
+    "seo": {
+      "title": "Derecho fiscal y contable en Madrid — Lex & Gestión",
+      "description": "IRPF, IVA, requerimientos de Hacienda y planificación fiscal para particulares y pymes en Madrid. Asesoría coordinada y cercana."
+    }
+  },
+  {
+    "slug": "derecho-mercantil",
+    "title": "Derecho mercantil",
+    "summary": "Constitución de sociedades, pactos de socios, contratos y secretaría societaria para empresas que crecen.",
+    "lead": "Seguridad jurídica para decidir, firmar y crecer con el respaldo de una estructura societaria bien ordenada.",
+    "intro": "Acompañamos a empresas en las decisiones que condicionan su futuro: cómo se constituyen, cómo se reparten el capital y el poder, cómo firman con terceros y cómo cumplen sus obligaciones societarias. Todo con una mirada preventiva y documentada.",
+    "audience": "Socios fundadores, pymes, startups y empresas familiares que necesitan ordenar su gobierno corporativo o revisar contratos relevantes.",
+    "bullets": [
+      "Constitución de sociedades y cambios estatutarios",
+      "Pactos de socios y acuerdos de inversión",
+      "Contratos mercantiles y condiciones generales",
+      "Secretaría societaria, actas y cuentas anuales"
+    ],
+    "icon": "mercantil",
+    "faq": [
+      {
+        "question": "¿Necesito un pacto de socios si somos pocos?",
+        "answer": "Especialmente si son pocos. Un pacto de socios regula qué ocurre en caso de desacuerdo, salida o entrada de nuevos inversores, y evita conflictos costosos más adelante."
+      },
+      {
+        "question": "¿Puedo cambiar el objeto social de mi empresa?",
+        "answer": "Sí, mediante modificación de estatutos y el acuerdo societario correspondiente. Revisamos la convocatoria, la documentación y la inscripción registral."
+      }
+    ],
+    "seo": {
+      "title": "Derecho mercantil en Madrid — Lex & Gestión",
+      "description": "Constitución de sociedades, pactos de socios, contratos y secretaría societaria en Madrid. Asesoría preventiva para empresas y pymes."
+    }
+  },
+  {
+    "slug": "gestoria-administrativa",
+    "title": "Gestoría administrativa",
+    "summary": "Extranjería, tráfico, certificados, subvenciones y gestiones del día a día, sin colas innecesarias.",
+    "lead": "Las gestiones administrativas, resueltas con orden y con un interlocutor que le informa en cada fase.",
+    "intro": "Reunimos la documentación, comprobamos los requisitos y presentamos las solicitudes en plazo. Le avisamos de lo que depende de usted y de lo que podemos tramitar nosotros, para que no tenga que repetir visitas ni perder citas.",
+    "audience": "Particulares y empresas que necesitan resolver trámites administrativos con seguridad, especialmente cuando hay plazos, requisitos técnicos o documentación extranjera.",
+    "bullets": [
+      "Extranjería, residencia, nacionalidad y reagrupación familiar",
+      "Tráfico, transferencias y documentación de vehículos",
+      "Certificados, legalizaciones y poderes notariales",
+      "Subvenciones, ayudas y expedientes administrativos"
+    ],
+    "icon": "gestoria",
+    "faq": [
+      {
+        "question": "¿Pueden revisar mi documentación antes de presentarla?",
+        "answer": "Sí. Revisamos requisitos, vigencia, traducciones y formatos antes de presentar el expediente para reducir el riesgo de requerimientos o denegaciones."
+      },
+      {
+        "question": "¿Tramitan gestiones de extranjería para familiares?",
+        "answer": "Sí, siempre que se cumplan los requisitos del procedimiento. Valoramos la situación familiar, los vínculos y la documentación disponible."
+      }
+    ],
+    "seo": {
+      "title": "Gestoría administrativa en Madrid — Lex & Gestión",
+      "description": "Extranjería, tráfico, certificados y subvenciones en Madrid. Gestoría administrativa con revisión previa y seguimiento del expediente."
+    }
+  }
+]

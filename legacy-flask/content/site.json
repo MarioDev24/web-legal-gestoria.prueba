@@ -1,0 +1,49 @@
+{
+  "brand": "Lex & Gestión",
+  "legal_name": "[Razón social pendiente]",
+  "tagline": "Abogados y gestores",
+  "description": "Despacho de asesoría jurídica y gestoría en Madrid. Derecho civil, familia, laboral, fiscal y mercantil, con trato cercano y rigor.",
+  "url": "https://lexygestion.example",
+  "email": "hola@lexygestion.example",
+  "phone": "+34 910 000 000",
+  "phone_href": "+34910000000",
+  "address": {
+    "street": "Calle de Ejemplo, 12",
+    "postal_code": "28001",
+    "city": "Madrid",
+    "province": "Madrid",
+    "country": "España"
+  },
+  "geo": {
+    "latitude": "40.4261",
+    "longitude": "-3.6868"
+  },
+  "hours": [
+    {
+      "label": "Lunes a jueves",
+      "time": "9:00 – 19:00"
+    },
+    {
+      "label": "Viernes",
+      "time": "9:00 – 14:00"
+    }
+  ],
+  "opening_hours": [
+    {
+      "days": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+      "opens": "09:00",
+      "closes": "19:00"
+    },
+    {
+      "days": ["Friday"],
+      "opens": "09:00",
+      "closes": "14:00"
+    }
+  ],
+  "social": {
+    "linkedin": "",
+    "instagram": ""
+  },
+  "legal_note": "La información de este sitio no constituye asesoramiento jurídico individualizado.",
+  "notice": "Los datos de contacto, la razón social y las cifras de este sitio son marcadores de posición pendientes de sustituir por los datos reales del despacho."
+}

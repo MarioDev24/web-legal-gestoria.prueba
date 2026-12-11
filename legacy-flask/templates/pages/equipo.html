@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% from "partials/icon.html" import icon %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Migas de pan">
+      <ol>
+        <li><a href="{{ url_for('home') }}">Inicio</a></li>
+        <li><span aria-current="page">Equipo</span></li>
+      </ol>
+    </nav>
+    <p class="eyebrow">Personas</p>
+    <h1 class="page-hero__title">Un equipo multidisciplinar, una sola conversación.</h1>
+    <p class="page-hero__lead">{{ team.intro }}</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="areas-equipo">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__main">
+        <p class="eyebrow">Áreas del equipo</p>
+        <h2 id="areas-equipo">Especialización conectada</h2>
+      </div>
+      <p class="section-head__lead">
+        Cada asunto tiene un responsable, pero se beneficia de la experiencia del conjunto cuando
+        intervienen varias materias.
+      </p>
+    </div>
+
+    <div class="team-grid">
+      {% for area in team.areas %}
+      <article class="team-card" data-reveal>
+        <h3 class="team-card__title">{{ area.title }}</h3>
+        <p class="team-card__text">{{ area.description }}</p>
+        <ul class="tag-list" aria-label="Materias principales">
+          {% for tag in area.tags %}
+          <li>{{ tag }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </div>
+
+    <p class="notice">{{ team.note }}</p>
+  </div>
+</section>
+
+<section class="section section--muted" aria-labelledby="equipo-contacto">
+  <div class="container container--narrow">
+    <div class="section-head section-head--stack">
+      <div class="section-head__main">
+        <p class="eyebrow">Contacto directo</p>
+        <h2 id="equipo-contacto">¿Quiere hablar con el área adecuada?</h2>
+        <p class="section-head__lead">
+          Cuéntenos su caso y le pondremos en contacto con el profesional que mejor pueda atenderle.
+        </p>
+      </div>
+    </div>
+    <div class="inline-actions">
+      <a class="btn btn--primary" href="{{ url_for('contact') }}">Solicitar una consulta</a>
+      <a class="btn btn--ghost" href="tel:{{ site.phone_href }}">{{ icon("phone", "icon icon--sm") }} {{ site.phone }}</a>
+      <a class="btn btn--ghost" href="mailto:{{ site.email }}">{{ icon("mail", "icon icon--sm") }} {{ site.email }}</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

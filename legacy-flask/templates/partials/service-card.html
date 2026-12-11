@@ -1,0 +1,12 @@
+{% from "partials/icon.html" import icon %}
+<article class="service-card" data-reveal>
+  <div class="service-card__top">
+    <span class="service-card__number">{{ "%02d" | format(card_index) }}</span>
+    <span class="service-card__icon">{{ icon(service.icon, "icon icon--lg") }}</span>
+  </div>
+  <h3 class="service-card__title">
+    <a href="{{ url_for('service_detail', slug=service.slug) }}">{{ service.title }}</a>
+  </h3>
+  <p class="service-card__text">{{ service.summary }}</p>
+  <span class="service-card__link">Ver servicio {{ icon("arrow-right", "icon icon--sm") }}</span>
+</article>

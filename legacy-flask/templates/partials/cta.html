@@ -1,0 +1,15 @@
+{% from "partials/icon.html" import icon %}
+<section class="cta-band" aria-labelledby="cta-title">
+  <div class="cta-band__pattern" aria-hidden="true"></div>
+  <div class="container cta-band__inner">
+    <div class="cta-band__content">
+      <p class="eyebrow eyebrow--light">Hablemos</p>
+      <h2 class="cta-band__title" id="cta-title">{{ cta_title | default("¿Tiene un asunto entre manos?") }}</h2>
+      <p class="cta-band__text">{{ cta_text | default("Cuéntenos su caso y le indicaremos cómo podemos ayudarle. Sin compromiso y con un interlocutor claro desde el primer día.") }}</p>
+    </div>
+    <div class="cta-band__actions">
+      <a class="btn btn--gold" href="{{ url_for('contact') }}">Solicitar una consulta</a>
+      <a class="btn btn--ghost-light" href="tel:{{ site.phone_href }}">{{ icon("phone", "icon icon--sm") }} {{ site.phone }}</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% from "partials/icon.html" import icon %}
+
+{% block content %}
+<section class="error-page">
+  <div class="container container--narrow">
+    <p class="eyebrow">Error 404</p>
+    <p class="error-page__code" aria-hidden="true">404</p>
+    <h1 class="error-page__title">No encontramos esta página</h1>
+    <p class="error-page__lead">
+      Puede que el enlace esté mal escrito, que la página haya cambiado de ubicación o que ya no
+      esté disponible. Estamos aquí para ayudarle a encontrar lo que busca.
+    </p>
+    <div class="error-page__actions">
+      <a class="btn btn--primary" href="{{ url_for('home') }}">Volver al inicio</a>
+      <a class="btn btn--ghost" href="{{ url_for('services_index') }}">Ver servicios</a>
+    </div>
+    <nav class="error-page__nav" aria-label="Enlaces útiles">
+      <a href="{{ url_for('about') }}">Sobre nosotros {{ icon("arrow-right", "icon icon--sm") }}</a>
+      <a href="{{ url_for('contact') }}">Contacto {{ icon("arrow-right", "icon icon--sm") }}</a>
+    </nav>
+  </div>
+</section>
+{% endblock %}

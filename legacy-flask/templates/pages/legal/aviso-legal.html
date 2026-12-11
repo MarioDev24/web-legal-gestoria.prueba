@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-hero page-hero--compact">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Migas de pan">
+      <ol>
+        <li><a href="{{ url_for('home') }}">Inicio</a></li>
+        <li><span aria-current="page">Aviso legal</span></li>
+      </ol>
+    </nav>
+    <p class="eyebrow">Información legal</p>
+    <h1 class="page-hero__title">Aviso legal</h1>
+    <p class="page-hero__lead">Información sobre el titular y las condiciones de uso de este sitio web.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container container--narrow">
+    <p class="legal-notice">
+      Plantilla pendiente de completar con los datos reales del despacho y de revisión por un
+      profesional. Sustituya los textos entre corchetes antes de publicar.
+    </p>
+
+    <div class="prose prose--legal">
+      <p>Última actualización: [DD/MM/AAAA].</p>
+
+      <h2>1. Titular del sitio web</h2>
+      <p>
+        En cumplimiento del deber de información recogido en el artículo 10 de la Ley 34/2002, de
+        Servicios de la Sociedad de la Información y de Comercio Electrónico, se indican los
+        siguientes datos:
+      </p>
+      <ul>
+        <li><strong>Denominación social:</strong> {{ site.legal_name }}</li>
+        <li><strong>Nombre comercial:</strong> {{ site.brand }}</li>
+        <li><strong>CIF:</strong> [CIF pendiente]</li>
+        <li><strong>Domicilio social:</strong> {{ site.address.street }}, {{ site.address.postal_code }} {{ site.address.city }}, {{ site.address.province }}, {{ site.address.country }}</li>
+        <li><strong>Correo electrónico:</strong> <a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        <li><strong>Teléfono:</strong> <a href="tel:{{ site.phone_href }}">{{ site.phone }}</a></li>
+        <li><strong>Datos registrales:</strong> [Registro Mercantil pendiente]</li>
+        <li><strong>Colegiación:</strong> [Colegio profesional y número de colegiado pendientes]</li>
+      </ul>
+
+      <h2>2. Objeto y condiciones de uso</h2>
+      <p>
+        Este sitio web tiene carácter informativo y presenta los servicios jurídicos, fiscales y de
+        gestoría del despacho. El acceso al sitio atribuye la condición de usuario e implica la
+        aceptación de las presentes condiciones.
+      </p>
+      <p>
+        El usuario se compromete a utilizar el sitio de forma lícita, sin realizar actuaciones que
+        puedan dañar la imagen, los intereses o los derechos del titular o de terceros.
+      </p>
+
+      <h2>3. Propiedad intelectual e industrial</h2>
+      <p>
+        Los contenidos, textos, diseños, marcas, logotipos, estructura y código de este sitio son
+        titularidad del despacho o se utilizan con autorización. Queda prohibida su reproducción,
+        distribución o transformación sin autorización expresa, salvo los usos permitidos por la
+        ley.
+      </p>
+
+      <h2>4. Responsabilidad</h2>
+      <p>
+        El titular procura que la información publicada esté actualizada y sea correcta, pero no
+        garantiza la ausencia de errores ni la disponibilidad continua del sitio. La información
+        general no sustituye el asesoramiento jurídico individualizado.
+      </p>
+      <p>
+        El titular no será responsable de los daños derivados del uso indebido del sitio ni de las
+        interrupciones ajenas a su control.
+      </p>
+
+      <h2>5. Enlaces</h2>
+      <p>
+        El sitio puede incluir enlaces a páginas de terceros. El titular no controla su contenido ni
+        asume responsabilidad por ellos. Si detecta un enlace inadecuado, puede comunicarlo a
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>.
+      </p>
+
+      <h2>6. Legislación aplicable</h2>
+      <p>
+        Las presentes condiciones se rigen por la legislación española. Cualquier controversia se
+        someterá a los juzgados y tribunales competentes conforme a la normativa aplicable.
+      </p>
+
+      <h2>7. Contacto</h2>
+      <p>
+        Para cualquier consulta relacionada con este aviso legal, puede escribir a
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a> o llamar al
+        <a href="tel:{{ site.phone_href }}">{{ site.phone }}</a>.
+      </p>
+    </div>
+  </div>
+</section>
+{% endblock %}

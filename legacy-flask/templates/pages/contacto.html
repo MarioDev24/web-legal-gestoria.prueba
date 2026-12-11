@@ -1,0 +1,150 @@
+{% extends "base.html" %}
+{% from "partials/icon.html" import icon %}
+
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Migas de pan">
+      <ol>
+        <li><a href="{{ url_for('home') }}">Inicio</a></li>
+        <li><span aria-current="page">Contacto</span></li>
+      </ol>
+    </nav>
+    <p class="eyebrow">Estamos para ayudarle</p>
+    <h1 class="page-hero__title">Cuéntenos su caso.</h1>
+    <p class="page-hero__lead">
+      Escríbanos o llámenos. Le indicaremos si podemos ayudarle, qué documentación conviene reunir
+      y cómo sería el siguiente paso.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-layout">
+    <div class="contact-main">
+      {% if contact_endpoint %}
+      <div class="form-card">
+        <h2 class="form-card__title">Solicitar una consulta</h2>
+        <p class="form-card__lead">Los campos marcados con <span aria-hidden="true">*</span> son obligatorios.</p>
+        <form class="contact-form" action="{{ contact_endpoint }}" method="post">
+          <div class="form-grid">
+            <div class="field">
+              <label for="nombre">Nombre y apellidos <span aria-hidden="true">*</span></label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="telefono">Teléfono</label>
+              <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel">
+            </div>
+            <div class="field">
+              <label for="area">Área de interés</label>
+              <select id="area" name="area">
+                <option value="">Seleccione un área</option>
+                {% for service in services %}
+                <option value="{{ service.title }}">{{ service.title }}</option>
+                {% endfor %}
+                <option value="Otro asunto">Otro asunto</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="mensaje">Cuéntenos brevemente su caso <span aria-hidden="true">*</span></label>
+            <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+          </div>
+          <div class="field field--check">
+            <input id="consent" name="consent" type="checkbox" required>
+            <label for="consent">He leído y acepto la <a href="{{ url_for('privacy') }}">política de privacidad</a> y el tratamiento de mis datos para atender esta consulta. <span aria-hidden="true">*</span></label>
+          </div>
+          <div class="honeypot" aria-hidden="true">
+            <label for="_gotcha">No rellenar este campo</label>
+            <input id="_gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="_subject" value="Nueva consulta desde la web">
+          <button class="btn btn--primary" type="submit">Enviar consulta</button>
+          <p class="form-note">
+            Este formulario se envía a un servicio externo de gestión de formularios. No incluya
+            documentación sensible en el mensaje.
+          </p>
+        </form>
+      </div>
+      {% else %}
+      <div class="form-card form-card--fallback">
+        <h2 class="form-card__title">Escríbanos directamente</h2>
+        <p class="form-card__lead">
+          El formulario online estará disponible próximamente. Mientras tanto, puede contactar con
+          el despacho por teléfono o correo electrónico.
+        </p>
+        <div class="fallback-actions">
+          <a class="btn btn--primary" href="tel:{{ site.phone_href }}">{{ icon("phone", "icon icon--sm") }} Llamar al {{ site.phone }}</a>
+          <a class="btn btn--ghost" href="mailto:{{ site.email }}">{{ icon("mail", "icon icon--sm") }} {{ site.email }}</a>
+        </div>
+        <p class="form-note">
+          Al escribirnos, evite incluir documentación sensible hasta que el despacho le indique el
+          canal adecuado.
+        </p>
+      </div>
+      {% endif %}
+
+      <div class="contact-details">
+        <h2 class="contact-details__title">Datos de contacto</h2>
+        <dl class="contact-details__list">
+          <div>
+            <dt>{{ icon("pin", "icon icon--sm") }} Dirección</dt>
+            <dd>
+              <address>
+                {{ site.address.street }}<br>
+                {{ site.address.postal_code }} {{ site.address.city }}, {{ site.address.province }}
+              </address>
+            </dd>
+          </div>
+          <div>
+            <dt>{{ icon("phone", "icon icon--sm") }} Teléfono</dt>
+            <dd><a href="tel:{{ site.phone_href }}">{{ site.phone }}</a></dd>
+          </div>
+          <div>
+            <dt>{{ icon("mail", "icon icon--sm") }} Correo electrónico</dt>
+            <dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+          </div>
+          <div>
+            <dt>{{ icon("clock", "icon icon--sm") }} Horario</dt>
+            <dd>
+              {% for block in site.hours %}
+              <span class="contact-details__hours">{{ block.label }}: {{ block.time }}</span>
+              {% endfor %}
+            </dd>
+          </div>
+        </dl>
+        <a class="text-link" href="https://www.google.com/maps/search/?api=1&query={{ (site.address.street ~ ', ' ~ site.address.postal_code ~ ' ' ~ site.address.city) | urlencode }}" target="_blank" rel="noopener noreferrer">
+          Cómo llegar {{ icon("arrow-right", "icon icon--sm") }}
+        </a>
+      </div>
+    </div>
+
+    <aside class="contact-aside">
+      <div class="contact-aside__card">
+        <p class="eyebrow eyebrow--light">Antes de escribir</p>
+        <h2 class="contact-aside__title">Qué nos ayuda a responder mejor</h2>
+        <ul class="checklist checklist--light">
+          <li>{{ icon("check", "icon icon--sm") }}<span>Un resumen breve de los hechos y las fechas</span></li>
+          <li>{{ icon("check", "icon icon--sm") }}<span>El área o materia que cree que le afecta</span></li>
+          <li>{{ icon("check", "icon icon--sm") }}<span>Si existe un plazo, citación o requerimiento</span></li>
+          <li>{{ icon("check", "icon icon--sm") }}<span>Un teléfono y un horario de contacto</span></li>
+        </ul>
+        <p class="contact-aside__note">
+          La primera conversación no sustituye un estudio jurídico completo. Sirve para orientar el
+          caso y decidir los siguientes pasos.
+        </p>
+      </div>
+      <div class="contact-aside__urgent">
+        <h3 class="contact-aside__urgent-title">¿Tiene un plazo urgente?</h3>
+        <p>Llámenos y díganoslo desde el primer momento para que podamos valorar la situación.</p>
+        <a class="btn btn--light btn--full" href="tel:{{ site.phone_href }}">{{ icon("phone", "icon icon--sm") }} {{ site.phone }}</a>
+      </div>
+    </aside>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="page-hero page-hero--compact">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Migas de pan">
+      <ol>
+        <li><a href="{{ url_for('home') }}">Inicio</a></li>
+        <li><span aria-current="page">Cookies</span></li>
+      </ol>
+    </nav>
+    <p class="eyebrow">Navegación</p>
+    <h1 class="page-hero__title">Política de cookies</h1>
+    <p class="page-hero__lead">Información sobre las cookies y tecnologías similares que utiliza este sitio.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container container--narrow">
+    <p class="legal-notice">
+      Plantilla pendiente de completar con los datos reales del despacho y de revisión por un
+      profesional. Sustituya los textos entre corchetes antes de publicar.
+    </p>
+
+    <div class="prose prose--legal">
+      <p>Última actualización: [DD/MM/AAAA].</p>
+
+      <h2>1. Qué son las cookies</h2>
+      <p>
+        Las cookies son pequeños archivos que se almacenan en el dispositivo al navegar por un
+        sitio web. Permiten recordar preferencias, medir el uso del sitio o mostrar contenidos
+        personalizados. También pueden utilizarse tecnologías similares, como el almacenamiento
+        local del navegador.
+      </p>
+
+      <h2>2. Cookies que utiliza este sitio</h2>
+      <p>
+        <strong>Actualmente, este sitio no utiliza cookies de análisis, publicidad ni seguimiento.</strong>
+        Solo podrían utilizarse cookies técnicas necesarias para el funcionamiento del alojamiento o
+        para recordar su decisión sobre el consentimiento.
+      </p>
+
+      <table class="legal-table">
+        <caption class="visually-hidden">Cookies utilizadas por el sitio</caption>
+        <thead>
+          <tr>
+            <th scope="col">Nombre</th>
+            <th scope="col">Tipo</th>
+            <th scope="col">Finalidad</th>
+            <th scope="col">Duración</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>—</td>
+            <td>—</td>
+            <td>No hay cookies no esenciales activas.</td>
+            <td>—</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. Consentimiento</h2>
+      <p>
+        Si en el futuro se incorporan cookies no esenciales, se mostrará un banner de consentimiento
+        previo con la opción de aceptar o rechazar. La decisión se guardará en el almacenamiento
+        local del navegador y podrá modificarse en cualquier momento.
+      </p>
+
+      <h2>4. Cómo desactivar las cookies</h2>
+      <p>
+        Puede configurar su navegador para bloquear o eliminar cookies. Tenga en cuenta que algunas
+        funciones técnicas podrían dejar de funcionar. Encontrará instrucciones en la ayuda de su
+        navegador:
+      </p>
+      <ul>
+        <li>[Enlace a la ayuda de Chrome]</li>
+        <li>[Enlace a la ayuda de Firefox]</li>
+        <li>[Enlace a la ayuda de Safari]</li>
+        <li>[Enlace a la ayuda de Edge]</li>
+      </ul>
+
+      <h2>5. Cambios en esta política</h2>
+      <p>
+        Podemos actualizar esta política si cambian las cookies utilizadas o la normativa aplicable.
+        Le recomendamos revisarla periódicamente.
+      </p>
+
+      <h2>6. Contacto</h2>
+      <p>
+        Si tiene dudas sobre esta política, escriba a
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>.
+      </p>
+    </div>
+  </div>
+</section>
+{% endblock %}
